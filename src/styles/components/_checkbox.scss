@@ -1,0 +1,22 @@
+@use '../utils' as *;
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  min-height: $tap-size;
+
+  &__input {
+    flex-shrink: 0;
+    width: 1.375rem;
+    height: 1.375rem;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+
+    @include focus-visible-ring;
+  }
+
+  &__label {
+    cursor: pointer;
+  }
+}
